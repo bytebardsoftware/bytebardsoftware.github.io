@@ -1,0 +1,13 @@
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- $title := .Get "title" | default "YouTube video" -}}
+<div class="not-prose my-8 border-2 border-primary shadow bg-base-100">
+  <iframe
+    class="block w-full aspect-video"
+    src="https://www.youtube.com/embed/{{ $id }}"
+    title="{{ $title }}"
+    style="border: 0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+    loading="lazy"></iframe>
+</div>

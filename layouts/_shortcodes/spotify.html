@@ -1,0 +1,6 @@
+{{- $type := .Get "type" | default "episode" -}}
+<iframe
+  src="https://open.spotify.com/embed/{{ $type }}/{{ .Get "id" }}"
+  class="w-full my-4" style="border: 0; border-radius: 12px" height="232"
+  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+  loading="lazy"></iframe>

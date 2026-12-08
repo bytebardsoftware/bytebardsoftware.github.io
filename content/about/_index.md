@@ -25,11 +25,13 @@ While most of my work is shut behind closed doors, I have also done substantial 
 
 I have appeared in both BazelCon talks and Aspect Insights, Aspect's Bazel podcast:
 
-{{< youtube id="kxsidsOCcS8" >}}
+{{< youtube uzeKH0zEs6U >}}
 
-{{< youtube __Y53X0PAMk >}}
+{{< spotify id="6Qlh2rCtd6cZRf5psD3IR9" >}}
 
 {{< youtube uSKCNDWuXjc >}}
+
+{{< youtube __Y53X0PAMk >}}
 
 ## My Mission
 
