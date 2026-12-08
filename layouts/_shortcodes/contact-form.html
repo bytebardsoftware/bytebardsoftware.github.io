@@ -1,5 +1,8 @@
-<!-- Google Calendar Appointment Scheduling begin -->
-<iframe
-  src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3kVzCKRls36ggij4IVH_Ia6UQICVhJWP_WM1_J4wTCbPfOeLHF5y7w9doz5SnYfFY3i49Ru1wm?gv=true"
-  style="border: 0" width="100%" height="1000px" frameborder="0"></iframe>
-<!-- end Google Calendar Appointment Scheduling -->
+{{- $schedule := .Get "schedule" | default "AcZssZ3kVzCKRls36ggij4IVH_Ia6UQICVhJWP_WM1_J4wTCbPfOeLHF5y7w9doz5SnYfFY3i49Ru1wm" -}}
+<div class="not-prose relative left-1/2 -translate-x-1/2 w-[min(64rem,calc(100vw-2rem))]">
+  <!-- Google Calendar Appointment Scheduling begin -->
+  <iframe
+    src="https://calendar.google.com/calendar/appointments/schedules/{{ $schedule }}?gv=true"
+    style="border: 0" width="100%" height="1000px" frameborder="0"></iframe>
+  <!-- end Google Calendar Appointment Scheduling -->
+</div>
